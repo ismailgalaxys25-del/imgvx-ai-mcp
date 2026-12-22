@@ -1,5 +1,7 @@
 # ImgVX AI MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ismailgalaxys25-del-imgvx-ai-mcp-a6f02c4e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ismailgalaxys25-del-imgvx-ai-mcp-a6f02c4e)
+
 Official [Model Context Protocol](https://modelcontextprotocol.io) server for [ImgVX AI](https://imgvx.com), free image tools that run in the browser.
 Connect it to Claude, ChatGPT, Cursor, VS Code, Windsurf, Zapier, Make, n8n or any other MCP client to:
 
